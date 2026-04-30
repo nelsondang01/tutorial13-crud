@@ -1,0 +1,32 @@
+<%- include("partials/_header") %>
+
+<h1>List of Books</h1>
+
+<a href="/create" class="btn btn-success mb-3">Add New Book</a>
+
+<table class="table table-bordered table-hover">
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Author</th>
+      <th>Comments</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% for (const book of model) { %>
+      <tr>
+        <td><%= book.title %></td>
+        <td><%= book.author %></td>
+        <td><%= book.comments %></td>
+        <td>
+          <a href="/edit/<%= book.book_id %>" class="btn btn-warning btn-sm">Edit</a>
+          <a href="/delete/<%= book.book_id %>" class="btn btn-danger btn-sm">Delete</a>
+        </td>
+      </tr>
+    <% } %>
+  </tbody>
+</table>
+
+<%- include("partials/_footer") %>

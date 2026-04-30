@@ -1,0 +1,14 @@
+<div class="mb-3">
+  <label for="title" class="form-label">Title</label>
+  <input type="text" class="form-control" id="title" name="title" value="<%= model.title || '' %>" required>
+</div>
+
+<div class="mb-3">
+  <label for="author" class="form-label">Author</label>
+  <input type="text" class="form-control" id="author" name="author" value="<%= model.author || '' %>" required>
+</div>
+
+<div class="mb-3">
+  <label for="comments" class="form-label">Comments</label>
+  <textarea class="form-control" id="comments" name="comments"><%= model.comments || '' %></textarea>
+</div>

@@ -1,0 +1,12 @@
+<%- include("partials/_header") %>
+
+<h1>Edit Book</h1>
+
+<form action="/edit/<%= model.book_id %>" method="post">
+  <%- include("partials/_editor") %>
+
+  <button type="submit" class="btn btn-warning">Update</button>
+  <a href="/books" class="btn btn-secondary">Cancel</a>
+</form>
+
+<%- include("partials/_footer") %>

@@ -1,0 +1,12 @@
+<%- include("partials/_header") %>
+
+<h1>Delete Book?</h1>
+
+<form action="/delete/<%= model.book_id %>" method="post">
+  <%- include("partials/_display") %>
+
+  <button type="submit" class="btn btn-danger">Delete</button>
+  <a href="/books" class="btn btn-secondary">Cancel</a>
+</form>
+
+<%- include("partials/_footer") %>

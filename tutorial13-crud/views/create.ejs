@@ -1,0 +1,12 @@
+<%- include("partials/_header") %>
+
+<h1>Create Book</h1>
+
+<form action="/create" method="post">
+  <%- include("partials/_editor") %>
+
+  <button type="submit" class="btn btn-success">Save</button>
+  <a href="/books" class="btn btn-secondary">Cancel</a>
+</form>
+
+<%- include("partials/_footer") %>
